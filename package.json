@@ -53,7 +53,7 @@
 		"check": "tsc -p tsconfig.json",
 		"test": "bun run build && bun test",
 		"rates:update": "bun scripts/update-rates.ts && biome check --write src/rates.generated.ts",
-		"lint": "biome check .",
+		"lint": "biome check . && oxlint --deny-warnings .",
 		"format": "biome check --write --unsafe ."
 	},
 	"dsh": {
@@ -83,28 +83,30 @@
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
+		"@biomejs/biome": "^2.6.10",
 		"@deepseek-ai/cordis": "^4.0.5",
 		"@deepseek-ai/dsh-client-ui-conversation": "^0.2.1-rc.2",
 		"@deepseek-ai/dsh-client-ui-primitives": "^0.2.1-rc.2",
+		"@deepseek-ai/dsh-client-ui-renderer": "^0.2.1-rc.2",
+		"@deepseek-ai/dsh-client-ui-session": "^0.2.1-rc.2",
 		"@deepseek-ai/dsh-client-ui-slots": "^0.2.1-rc.2",
 		"@deepseek-ai/dsh-llm": "^0.2.1-rc.2",
+		"@deepseek-ai/dsh-llm-retry": "^0.2.1-rc.2",
 		"@deepseek-ai/dsh-session": "^0.2.1-rc.2",
 		"@deepseek-ai/dsh-session-projection": "^0.2.1-rc.2",
 		"@deepseek-ai/schemastery": "^3.18.5",
 		"@types/bun": "^1.4.3",
 		"@types/react": "~19.3.0",
-		"react": "^19.3.1",
-		"typescript": "^7.0.2",
-		"zod": "^4.6.7",
-		"@deepseek-ai/dsh-client-ui-session": "^0.2.1-rc.2",
-		"@deepseek-ai/dsh-client-ui-renderer": "^0.2.1-rc.2",
-		"@deepseek-ai/dsh-llm-retry": "^0.2.1-rc.2",
-		"react-dom": "^19.3.1",
 		"@types/react-dom": "~19.3.0",
-		"@biomejs/biome": "^2.5.15",
-		"@yuu1111/biome-config": "^2.2.4",
-		"@yuu1111/tsconfig": "^1.0.7",
+		"@yuu1111/biome-config": "^2.2.9",
 		"@yuu1111/knip-config": "^2.1.0",
-		"knip": "^6.41.0"
+		"@yuu1111/oxc-config": "^0.1.0",
+		"@yuu1111/tsconfig": "^1.0.7",
+		"knip": "^6.41.0",
+		"oxlint": "^1.96.0",
+		"react": "^19.3.1",
+		"react-dom": "^19.3.1",
+		"typescript": "^7.0.2",
+		"zod": "^4.6.7"
 	}
 }
